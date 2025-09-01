@@ -1,0 +1,27 @@
+p {
+    color:red;
+    }
+    body {
+        background-color: yellow;
+    }
+.svarttext{
+    color:black;
+    text-align:center;
+    background-color: whitesmoke;
+}
+h1{
+    font-family: arial;
+    font-size: 22px;
+    
+}
+.högerjusterat {
+    text-align: right;
+}
+a{
+    text-decoration:none;
+}
+p.one{
+    border-style: solid;
+    border-width: 5px;
+}
+

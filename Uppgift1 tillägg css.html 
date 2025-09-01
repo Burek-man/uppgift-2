@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <title>Charlie</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+       <h1>Charlie</h1> 
+       <p class="one">Jag heter Charlie och jag kommer ifrån Växjö och jag är 16 år</p>
+       <h2> Mina intressen</h2>
+       <p> Mina intressen är att spela och kolla på fotboll. Jag tycker även om att spela med kompisar</p>
+       <h2 class="svarttext">Försäljning och service lärling</h2>
+       <p class="svarttext"> Jag valde försäljning och service lärlilng eftersom att man får ha apl så att man slipper att vara i skolan.</p>
+       <h3 class=" högerjusterat">Mina tankar om kursen</h3>
+       <p class=" högerjusterat"> Jag vill lära om webbutveckling och hur man programera</p>
+       <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Kungsmadskolan_V%C3%A4xj%C3%B6.jpg" alt="Bild på Kungsmadskolan"></a>
+<p> Klicka här för att komma till</p>
+<a href="https://www.vaxjo.se/sidor/forskola-och-skola/gymnasieskola/kungsmadskolan.html">Kungsmadskolan</a>
+    </body>
+ 
+
+</html>
